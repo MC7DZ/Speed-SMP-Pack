@@ -11,6 +11,14 @@
       "chars": [""]
     },
     {
+      "_comment": "cardsGUI",
+      "type": "bitmap",
+      "file": "minecraft:gui/cards.png",
+      "ascent": 73,
+      "height": 256,
+      "chars": ["\ue002"]
+    },
+    {
       "type": "bitmap",
       "file": "minecraft:gui/pixel.png",
       "ascent": -2000,

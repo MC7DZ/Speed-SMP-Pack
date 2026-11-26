@@ -42,6 +42,20 @@
           "type": "minecraft:model",
           "model": "minecraft:item/storm"
         }
+      },
+      {
+        "threshold": 6.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/wip"
+        }
+      },
+      {
+        "threshold": 7.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/unknown"
+        }
       }
     ]
   }
