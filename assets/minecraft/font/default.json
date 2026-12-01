@@ -1,4 +1,3 @@
-
 {
 
   "providers": [
@@ -716,6 +715,1044 @@
         "\ue818"
       ],
       "_comment": "-------------------------------------------Ember End here-------------------------------------------"
+    },
+    {
+      "_comment": "-------------------------------------------Bulwark start here-------------------------------------------",
+      "type": "bitmap",
+      "file": "minecraft:bulwark/c1.png",
+      "ascent": 13,
+      "height": 20,
+      "chars": [
+        "\ue900"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:bulwark/c2.png",
+      "ascent": 13,
+      "height": 20,
+      "chars": [
+        "\ue901"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:bulwark/c3.png",
+      "ascent": 13,
+      "height": 20,
+      "chars": [
+        "\ue902"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:bulwark/c4.png",
+      "ascent": 13,
+      "height": 20,
+      "chars": [
+        "\ue903"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:bulwark/c5.png",
+      "ascent": 13,
+      "height": 20,
+      "chars": [
+        "\ue904"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:bulwark/c6.png",
+      "ascent": 13,
+      "height": 20,
+      "chars": [
+        "\ue905"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:bulwark/c7.png",
+      "ascent": 13,
+      "height": 20,
+      "chars": [
+        "\ue906"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:bulwark/c8.png",
+      "ascent": 13,
+      "height": 20,
+      "chars": [
+        "\ue907"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:bulwark/c9.png",
+      "ascent": 13,
+      "height": 20,
+      "chars": [
+        "\ue908"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:bulwark/c10.png",
+      "ascent": 13,
+      "height": 20,
+      "chars": [
+        "\ue909"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:bulwark/c11.png",
+      "ascent": 13,
+      "height": 20,
+      "chars": [
+        "\ue910"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:bulwark/c12.png",
+      "ascent": 13,
+      "height": 20,
+      "chars": [
+        "\ue911"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:bulwark/c13.png",
+      "ascent": 13,
+      "height": 20,
+      "chars": [
+        "\ue912"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:bulwark/c14.png",
+      "ascent": 13,
+      "height": 20,
+      "chars": [
+        "\ue913"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:bulwark/full.png",
+      "ascent": 14,
+      "height": 20,
+      "chars": [
+        "\ue914"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:bulwark/bulwark.png",
+      "ascent": 13,
+      "height": 20,
+      "chars": [
+        "\ue915"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:bulwark/ready_disabled.png",
+      "ascent": 13,
+      "height": 20,
+      "chars": [
+        "\ue916"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:bulwark/ready.png",
+      "ascent": 14,
+      "height": 25,
+      "chars": [
+        "\ue917"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:bulwark/bulwark_disabled.png",
+      "ascent": 13,
+      "height": 20,
+      "chars": [
+        "\ue918"
+      ],
+      "_comment": "-------------------------------------------Bulwark End here-------------------------------------------"
+    },
+    {
+      "_comment": "-------------------------------------------Slime start here-------------------------------------------",
+      "type": "bitmap",
+      "file": "minecraft:slime/c1.png",
+      "ascent": 13,
+      "height": 20,
+      "chars": [
+        "\uea00"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:slime/c2.png",
+      "ascent": 13,
+      "height": 20,
+      "chars": [
+        "\uea01"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:slime/c3.png",
+      "ascent": 13,
+      "height": 20,
+      "chars": [
+        "\uea02"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:slime/c4.png",
+      "ascent": 13,
+      "height": 20,
+      "chars": [
+        "\uea03"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:slime/c5.png",
+      "ascent": 13,
+      "height": 20,
+      "chars": [
+        "\uea04"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:slime/c6.png",
+      "ascent": 13,
+      "height": 20,
+      "chars": [
+        "\uea05"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:slime/c7.png",
+      "ascent": 13,
+      "height": 20,
+      "chars": [
+        "\uea06"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:slime/c8.png",
+      "ascent": 13,
+      "height": 20,
+      "chars": [
+        "\uea07"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:slime/c9.png",
+      "ascent": 13,
+      "height": 20,
+      "chars": [
+        "\uea08"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:slime/c10.png",
+      "ascent": 13,
+      "height": 20,
+      "chars": [
+        "\uea09"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:slime/c11.png",
+      "ascent": 13,
+      "height": 20,
+      "chars": [
+        "\uea10"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:slime/c12.png",
+      "ascent": 13,
+      "height": 20,
+      "chars": [
+        "\uea11"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:slime/c13.png",
+      "ascent": 13,
+      "height": 20,
+      "chars": [
+        "\uea12"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:slime/c14.png",
+      "ascent": 13,
+      "height": 20,
+      "chars": [
+        "\uea13"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:slime/full.png",
+      "ascent": 14,
+      "height": 20,
+      "chars": [
+        "\uea14"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:slime/slime.png",
+      "ascent": 13,
+      "height": 20,
+      "chars": [
+        "\uea15"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:slime/ready_disabled.png",
+      "ascent": 13,
+      "height": 20,
+      "chars": [
+        "\uea16"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:slime/ready.png",
+      "ascent": 14,
+      "height": 25,
+      "chars": [
+        "\uea17"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:slime/slime_disabled.png",
+      "ascent": 13,
+      "height": 20,
+      "chars": [
+        "\uea18"
+      ],
+      "_comment": "-------------------------------------------Slime End here-------------------------------------------"
+    },
+    {
+      "_comment": "-------------------------------------------Leaper start here-------------------------------------------",
+      "type": "bitmap",
+      "file": "minecraft:leaper/c1.png",
+      "ascent": 13,
+      "height": 20,
+      "chars": [
+        "\ueb00"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:leaper/c2.png",
+      "ascent": 13,
+      "height": 20,
+      "chars": [
+        "\ueb01"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:leaper/c3.png",
+      "ascent": 13,
+      "height": 20,
+      "chars": [
+        "\ueb02"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:leaper/c4.png",
+      "ascent": 13,
+      "height": 20,
+      "chars": [
+        "\ueb03"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:leaper/c5.png",
+      "ascent": 13,
+      "height": 20,
+      "chars": [
+        "\ueb04"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:leaper/c6.png",
+      "ascent": 13,
+      "height": 20,
+      "chars": [
+        "\ueb05"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:leaper/c7.png",
+      "ascent": 13,
+      "height": 20,
+      "chars": [
+        "\ueb06"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:leaper/c8.png",
+      "ascent": 13,
+      "height": 20,
+      "chars": [
+        "\ueb07"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:leaper/c9.png",
+      "ascent": 13,
+      "height": 20,
+      "chars": [
+        "\ueb08"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:leaper/c10.png",
+      "ascent": 13,
+      "height": 20,
+      "chars": [
+        "\ueb09"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:leaper/c11.png",
+      "ascent": 13,
+      "height": 20,
+      "chars": [
+        "\ueb10"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:leaper/c12.png",
+      "ascent": 13,
+      "height": 20,
+      "chars": [
+        "\ueb11"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:leaper/c13.png",
+      "ascent": 13,
+      "height": 20,
+      "chars": [
+        "\ueb12"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:leaper/c14.png",
+      "ascent": 13,
+      "height": 20,
+      "chars": [
+        "\ueb13"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:leaper/full.png",
+      "ascent": 14,
+      "height": 20,
+      "chars": [
+        "\ueb14"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:leaper/leaper.png",
+      "ascent": 13,
+      "height": 20,
+      "chars": [
+        "\ueb15"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:leaper/ready_disabled.png",
+      "ascent": 13,
+      "height": 20,
+      "chars": [
+        "\ueb16"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:leaper/ready.png",
+      "ascent": 14,
+      "height": 25,
+      "chars": [
+        "\ueb17"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:leaper/leaper_disabled.png",
+      "ascent": 13,
+      "height": 20,
+      "chars": [
+        "\ueb18"
+      ],
+      "_comment": "-------------------------------------------Leaper End here-------------------------------------------"
+    },
+    {
+      "_comment": "-------------------------------------------Trickster start here-------------------------------------------",
+      "type": "bitmap",
+      "file": "minecraft:trickster/c1.png",
+      "ascent": 13,
+      "height": 20,
+      "chars": [
+        "\uec00"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:trickster/c2.png",
+      "ascent": 13,
+      "height": 20,
+      "chars": [
+        "\uec01"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:trickster/c3.png",
+      "ascent": 13,
+      "height": 20,
+      "chars": [
+        "\uec02"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:trickster/c4.png",
+      "ascent": 13,
+      "height": 20,
+      "chars": [
+        "\uec03"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:trickster/c5.png",
+      "ascent": 13,
+      "height": 20,
+      "chars": [
+        "\uec04"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:trickster/c6.png",
+      "ascent": 13,
+      "height": 20,
+      "chars": [
+        "\uec05"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:trickster/c7.png",
+      "ascent": 13,
+      "height": 20,
+      "chars": [
+        "\uec06"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:trickster/c8.png",
+      "ascent": 13,
+      "height": 20,
+      "chars": [
+        "\uec07"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:trickster/c9.png",
+      "ascent": 13,
+      "height": 20,
+      "chars": [
+        "\uec08"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:trickster/c10.png",
+      "ascent": 13,
+      "height": 20,
+      "chars": [
+        "\uec09"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:trickster/c11.png",
+      "ascent": 13,
+      "height": 20,
+      "chars": [
+        "\uec10"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:trickster/c12.png",
+      "ascent": 13,
+      "height": 20,
+      "chars": [
+        "\uec11"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:trickster/c13.png",
+      "ascent": 13,
+      "height": 20,
+      "chars": [
+        "\uec12"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:trickster/c14.png",
+      "ascent": 13,
+      "height": 20,
+      "chars": [
+        "\uec13"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:trickster/full.png",
+      "ascent": 14,
+      "height": 20,
+      "chars": [
+        "\uec14"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:trickster/trickster.png",
+      "ascent": 13,
+      "height": 20,
+      "chars": [
+        "\uec15"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:trickster/ready_disabled.png",
+      "ascent": 13,
+      "height": 20,
+      "chars": [
+        "\uec16"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:trickster/ready.png",
+      "ascent": 14,
+      "height": 25,
+      "chars": [
+        "\uec17"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:trickster/trickster_disabled.png",
+      "ascent": 13,
+      "height": 20,
+      "chars": [
+        "\uec18"
+      ],
+      "_comment": "-------------------------------------------Trickster End here-------------------------------------------"
+    },
+    {
+      "_comment": "-------------------------------------------Confuser start here-------------------------------------------",
+      "type": "bitmap",
+      "file": "minecraft:confuser/c1.png",
+      "ascent": 13,
+      "height": 20,
+      "chars": [
+        "\ued00"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:confuser/c2.png",
+      "ascent": 13,
+      "height": 20,
+      "chars": [
+        "\ued01"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:confuser/c3.png",
+      "ascent": 13,
+      "height": 20,
+      "chars": [
+        "\ued02"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:confuser/c4.png",
+      "ascent": 13,
+      "height": 20,
+      "chars": [
+        "\ued03"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:confuser/c5.png",
+      "ascent": 13,
+      "height": 20,
+      "chars": [
+        "\ued04"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:confuser/c6.png",
+      "ascent": 13,
+      "height": 20,
+      "chars": [
+        "\ued05"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:confuser/c7.png",
+      "ascent": 13,
+      "height": 20,
+      "chars": [
+        "\ued06"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:confuser/c8.png",
+      "ascent": 13,
+      "height": 20,
+      "chars": [
+        "\ued07"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:confuser/c9.png",
+      "ascent": 13,
+      "height": 20,
+      "chars": [
+        "\ued08"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:confuser/c10.png",
+      "ascent": 13,
+      "height": 20,
+      "chars": [
+        "\ued09"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:confuser/c11.png",
+      "ascent": 13,
+      "height": 20,
+      "chars": [
+        "\ued10"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:confuser/c12.png",
+      "ascent": 13,
+      "height": 20,
+      "chars": [
+        "\ued11"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:confuser/c13.png",
+      "ascent": 13,
+      "height": 20,
+      "chars": [
+        "\ued12"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:confuser/c14.png",
+      "ascent": 13,
+      "height": 20,
+      "chars": [
+        "\ued13"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:confuser/full.png",
+      "ascent": 14,
+      "height": 20,
+      "chars": [
+        "\ued14"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:confuser/confuser.png",
+      "ascent": 13,
+      "height": 20,
+      "chars": [
+        "\ued15"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:confuser/ready_disabled.png",
+      "ascent": 13,
+      "height": 20,
+      "chars": [
+        "\ued16"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:confuser/ready.png",
+      "ascent": 14,
+      "height": 25,
+      "chars": [
+        "\ued17"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:confuser/confuser_disabled.png",
+      "ascent": 13,
+      "height": 20,
+      "chars": [
+        "\ued18"
+      ],
+      "_comment": "-------------------------------------------Confuser End here-------------------------------------------"
+    },
+    {
+      "_comment": "-------------------------------------------Chrono start here-------------------------------------------",
+      "type": "bitmap",
+      "file": "minecraft:chrono/c1.png",
+      "ascent": 13,
+      "height": 20,
+      "chars": [
+        "\uee00"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:chrono/c2.png",
+      "ascent": 13,
+      "height": 20,
+      "chars": [
+        "\uee01"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:chrono/c3.png",
+      "ascent": 13,
+      "height": 20,
+      "chars": [
+        "\uee02"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:chrono/c4.png",
+      "ascent": 13,
+      "height": 20,
+      "chars": [
+        "\uee03"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:chrono/c5.png",
+      "ascent": 13,
+      "height": 20,
+      "chars": [
+        "\uee04"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:chrono/c6.png",
+      "ascent": 13,
+      "height": 20,
+      "chars": [
+        "\uee05"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:chrono/c7.png",
+      "ascent": 13,
+      "height": 20,
+      "chars": [
+        "\uee06"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:chrono/c8.png",
+      "ascent": 13,
+      "height": 20,
+      "chars": [
+        "\uee07"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:chrono/c9.png",
+      "ascent": 13,
+      "height": 20,
+      "chars": [
+        "\uee08"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:chrono/c10.png",
+      "ascent": 13,
+      "height": 20,
+      "chars": [
+        "\uee09"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:chrono/c11.png",
+      "ascent": 13,
+      "height": 20,
+      "chars": [
+        "\uee10"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:chrono/c12.png",
+      "ascent": 13,
+      "height": 20,
+      "chars": [
+        "\uee11"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:chrono/c13.png",
+      "ascent": 13,
+      "height": 20,
+      "chars": [
+        "\uee12"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:chrono/c14.png",
+      "ascent": 13,
+      "height": 20,
+      "chars": [
+        "\uee13"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:chrono/full.png",
+      "ascent": 14,
+      "height": 20,
+      "chars": [
+        "\uee14"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:chrono/chrono.png",
+      "ascent": 13,
+      "height": 20,
+      "chars": [
+        "\uee15"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:chrono/ready_disabled.png",
+      "ascent": 13,
+      "height": 20,
+      "chars": [
+        "\uee16"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:chrono/ready.png",
+      "ascent": 14,
+      "height": 25,
+      "chars": [
+        "\uee17"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:chrono/chrono_disabled.png",
+      "ascent": 13,
+      "height": 20,
+      "chars": [
+        "\uee18"
+      ],
+      "_comment": "-------------------------------------------Chrono End here-------------------------------------------"
     }
   ]
 }
