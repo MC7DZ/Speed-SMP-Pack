@@ -11,12 +11,12 @@
       "",
       {"text": "⚡ Speed SMP","color":"aqua","bold":true},
       {"text": " Pack\n","color":"gray"},
-      {"text": "By","color":"gold"},
+      {"text": "By ","color":"gold"},
       {"object": "player","player":{"id":[-205761000,1758546311,-1471599146,225499695]},"color":"white"},
-      {"text": "Monib_","color":"green"},
-      {"text": "|","color":"gray"},
+      {"text": " Monib_","color":"green"},
+      {"text": " | ","color":"gray"},
       {"object": "player","player":{"id":[1146566810,1886537470,-1146848630,-1302547436]},"color":"white"},
-      {"text": "IcoBit","color":"red"}
+      {"text": " IcoBit","color":"red"}
     ]
   }
 }
