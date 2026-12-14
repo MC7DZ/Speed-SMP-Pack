@@ -7,6 +7,16 @@
       "min_inclusive": 15,
       "max_inclusive": 9999
     },
-    "description": "§b§l⚡ Speed SMP §7Pack\n§6By §aMC7DZ §7| §c_TheIc0nic"
+    "description": [
+      "",
+      {"text": "⚡ Speed SMP","color":"aqua","bold":true},
+      {"text": " Pack\n","color":"gray"},
+      {"text": "By","color":"gold"},
+      {"object": "player","player":{"id":[-205761000,1758546311,-1471599146,225499695]},"color":"white"},
+      {"text": "Monib_","color":"green"},
+      {"text": "|","color":"gray"},
+      {"object": "player","player":{"id":[1146566810,1886537470,-1146848630,-1302547436]},"color":"white"},
+      {"text": "IcoBit","color":"red"}
+    ]
   }
 }
