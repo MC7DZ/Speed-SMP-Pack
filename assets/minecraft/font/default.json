@@ -172,8 +172,8 @@
     {
       "type": "bitmap",
       "file": "minecraft:wip/wip_default_color/ready_disabled.png",
-      "ascent": 13,
-      "height": 20,
+      "ascent": 14,
+      "height": 25,
       "chars": [
         "\ue490"
       ]
@@ -345,8 +345,8 @@
     {
       "type": "bitmap",
       "file": "minecraft:phantom/ready_disabled.png",
-      "ascent": 13,
-      "height": 20,
+      "ascent": 14,
+      "height": 25,
       "chars": [
         "\ue616"
       ]
@@ -518,8 +518,8 @@
     {
       "type": "bitmap",
       "file": "minecraft:ember/ready_disabled.png",
-      "ascent": 13,
-      "height": 20,
+      "ascent": 14,
+      "height": 25,
       "chars": [
         "\ue716"
       ]
@@ -691,8 +691,8 @@
     {
       "type": "bitmap",
       "file": "minecraft:storm/ready_disabled.png",
-      "ascent": 13,
-      "height": 20,
+      "ascent": 14,
+      "height": 25,
       "chars": [
         "\ue816"
       ]
@@ -864,8 +864,8 @@
     {
       "type": "bitmap",
       "file": "minecraft:bulwark/ready_disabled.png",
-      "ascent": 13,
-      "height": 20,
+      "ascent": 14,
+      "height": 25,
       "chars": [
         "\ue916"
       ]
@@ -1037,8 +1037,8 @@
     {
       "type": "bitmap",
       "file": "minecraft:slime/ready_disabled.png",
-      "ascent": 13,
-      "height": 20,
+      "ascent": 14,
+      "height": 25,
       "chars": [
         "\uea16"
       ]
@@ -1210,8 +1210,8 @@
     {
       "type": "bitmap",
       "file": "minecraft:leaper/ready_disabled.png",
-      "ascent": 13,
-      "height": 20,
+      "ascent": 14,
+      "height": 25,
       "chars": [
         "\ueb16"
       ]
@@ -1383,8 +1383,8 @@
     {
       "type": "bitmap",
       "file": "minecraft:trickster/ready_disabled.png",
-      "ascent": 13,
-      "height": 20,
+      "ascent": 14,
+      "height": 25,
       "chars": [
         "\uec16"
       ]
@@ -1556,8 +1556,8 @@
     {
       "type": "bitmap",
       "file": "minecraft:confuser/ready_disabled.png",
-      "ascent": 13,
-      "height": 20,
+      "ascent": 14,
+      "height": 25,
       "chars": [
         "\ued16"
       ]
@@ -1729,8 +1729,8 @@
     {
       "type": "bitmap",
       "file": "minecraft:chrono/ready_disabled.png",
-      "ascent": 13,
-      "height": 20,
+      "ascent": 14,
+      "height": 25,
       "chars": [
         "\uee16"
       ]
