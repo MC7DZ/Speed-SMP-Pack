@@ -25,8 +25,7 @@
   
 </p>
 
-> [!NOTICE]
-> This resource pack is required to experience [SpeedSMP](https://modrinth.com/plugin/speedsmp) exactly as intended. It adds custom assets that allow the server's plugins and features to function correctly.
+ This resource pack is required to experience [SpeedSMP](https://modrinth.com/plugin/speedsmp) exactly as intended. It adds custom assets that allow the server's plugins and features to function correctly.
 
 ## Server Configuration
 If you are managing your own server and need to combine this pack with others, you can use the [Phoenix Resource Pack Merger](https://www.phoenixplugins.com/tools/resource-pack-merger) to handle the integration.
