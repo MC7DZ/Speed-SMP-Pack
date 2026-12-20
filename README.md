@@ -25,12 +25,8 @@
   
 </p>
 
-This resource pack is required to experience [SpeedSMP](https://modrinth.com/plugin/speedsmp) exactly as intended. It adds custom assets that allow the server's plugins and features to function correctly.
-
-## Features
-- Custom Icons: icons for server plugins to identify custom abilities and features.
-- Custom Menus: Custom user interfaces for in-game menus to improve gameplay.
-- Custom Items: New textures and models for unique skills, tools, and items exclusive to SpeedSMP.
+> [!NOTICE]
+> This resource pack is required to experience [SpeedSMP](https://modrinth.com/plugin/speedsmp) exactly as intended. It adds custom assets that allow the server's plugins and features to function correctly.
 
 ## Server Configuration
 If you are managing your own server and need to combine this pack with others, you can use the [Phoenix Resource Pack Merger](https://www.phoenixplugins.com/tools/resource-pack-merger) to handle the integration.
